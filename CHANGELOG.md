@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="docs/flags/de.svg" height="14" alt="DE"> <b>Deutsch</b> &nbsp;·&nbsp; <img src="docs/flags/gb.svg" height="14" alt="GB"> <a href="CHANGELOG.en.md">English</a>
+<img src="docs/flags/de.svg" height="14" alt="DE"> <a href="CHANGELOG.de.md">Deutsch</a> &nbsp;·&nbsp; <img src="docs/flags/gb.svg" height="14" alt="GB"> <b>English</b>
 
-# Änderungen
+# Changelog
 
-**Alle Neuerungen in FACommands, die neueste Version zuerst.**
+**Everything new in FACommands, latest version first.**
 
 [Download](../../releases/latest) · [README](README.md)
 
@@ -12,44 +12,44 @@
 
 ## 1.9.0
 
-- Plugin auf .NET 9 portiert
-- Auf TShock 6.2.1 aktualisiert (Terraria 1.4.5.8)
-- Cooldowns werden je Spieler mit monotoner Zeit gemessen, Änderungen der Systemuhr verlängern sie nicht mehr
-- Befehle werden nur einmal registriert und beim Entladen des Plugins sauber wieder entfernt
+- Plugin ported to .NET 9
+- Updated to TShock 6.2.1 (Terraria 1.4.5.8)
+- Cooldowns are tracked per player with monotonic time, so changing the system clock no longer extends them
+- Commands are registered only once and removed cleanly when the plugin unloads
 
 ## 1.8.0
 
-- Auf .NET 6 portiert
-- Auf TShock 5.1.3 aktualisiert
-- README mit allen Befehlen und Rechten ergänzt
+- Ported to .NET 6
+- Updated to TShock 5.1.3
+- Added a README listing all commands and permissions
 
 ## 1.7.1
 
-- Spielersuche (`FindPlayer`) repariert
-- Fehlende NPCs bei `/npcr` ergänzt
-- Fehlermeldung, wenn das Neuladen der Konfiguration fehlschlägt
-- `/binfo` erkennt fehlende Parameter jetzt korrekt
+- Fixed player lookup (`FindPlayer`)
+- Added missing NPCs to `/npcr`
+- Error message when reloading the config fails
+- `/binfo` now detects missing parameters correctly
 
 ## 1.7.0
 
-- Auf TShock 4.4.0 aktualisiert
-- Mitgelieferte Bibliotheken aus dem Repo entfernt
+- Updated to TShock 4.4.0
+- Removed bundled libraries from the repo
 
 ## 1.6.0
 
-- Plugin komplett neu geschrieben
-- Neue Konfigurationsdatei `FACommands.json`, neu ladbar mit `/facreload`
+- Plugin completely rewritten
+- New config file `FACommands.json`, reloadable with `/facreload`
 
 ## 1.5.0
 
-- `/slay` repariert
-- Diverse Fehlerbehebungen
+- Fixed `/slay`
+- Various bug fixes
 
 ## 1.4.0
 
-- Neuer Befehl `/diceroll`
-- An die neue TShock-API angepasst
+- New command `/diceroll`
+- Adapted to the new TShock API
 
 ## 1.0.0
 
-- Erste Version
+- First version

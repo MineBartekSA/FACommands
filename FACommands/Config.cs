@@ -18,7 +18,6 @@ public class Config
         try
         {
             var conf = new Config();
-            conf.Validate();
             Directory.CreateDirectory(TShock.SavePath);
             Write(conf);
             return conf;
@@ -78,14 +77,14 @@ public class Config
 
     internal void Validate()
     {
-        if (RankList == null || RankList.Any(rank => string.IsNullOrEmpty(rank))
+        if (RankList == null || RankList.Any(rank => string.IsNullOrEmpty(rank)))
             throw new JsonSerializationException("Rank List must be an array of non-empty strings.");
         if (NpcList == null || NpcList.Any(id => id <= 0 || id >= NPCID.Count))
             throw new JsonSerializationException($"NPC Spawn List must contain IDs from 1 to {NPCID.Count - 1}.");
         if (OwnerBroadcastPrefix == null)
             throw new JsonSerializationException("Owner broadcast prefix must not be null.");
-        if (string.IsNullOrEmpty(OwnerBroadcastColor))
-            throw new JsonSerializationException("Owner broadcast color must be a non-empty string.");
+        if (OwnerBroadcastColor == null)
+            throw new JsonSerializationException("Owner broadcast color must not be null.");
         if (MinRollDice > MaxRollDice)
             throw new JsonSerializationException("Min Roll Dice must not exceed Max Roll Dice.");
         foreach (var property in typeof(Config).GetProperties().Where(p => p.Name.EndsWith("Cooldown", StringComparison.Ordinal)))

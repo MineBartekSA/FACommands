@@ -3,7 +3,7 @@ Fun and Admin commands
 
 Originally created by Hiarni & Zaicon
 
-[Download](../../releases/latest) · [Changelog](CHANGELOG.en.md)
+[Download](../../releases/latest) · [Changelog](CHANGELOG.md)
 
 ## Commands & Permissions
 
