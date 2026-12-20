@@ -3,6 +3,13 @@ Fun and Admin commands
 
 Originally created by Hiarni & Zaicon
 
+![Version](https://img.shields.io/badge/Version-1.9.0-5b6cff)
+![TShock](https://img.shields.io/badge/TShock-6.2-65a30d)
+![.NET](https://img.shields.io/badge/.NET_9-C%23-512bd4?logo=dotnet&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-f5a623)
+
+[**Download**](../../releases/latest) · [**All versions**](../../releases) · [**Changelog**](CHANGELOG.md)
+
 ## Commands & Permissions
 
 Most commands have cooldowns. You can give the `facommands.nocd` permission to disable cooldowns.
