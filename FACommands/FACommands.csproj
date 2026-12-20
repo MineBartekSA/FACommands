@@ -3,10 +3,10 @@
         <TargetFramework>net9.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
         <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
 
-        <Version>1.9.0</Version>
+        <Version>1.9.1</Version>
         <Authors>MineBartekSA, Hiarni, Zaicon</Authors>
         <Product>FACommands</Product>
         <Description>Fun and Admin Commands for TShock 6.2.1 for Terraria 1.4.5.8</Description>

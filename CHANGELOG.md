@@ -10,6 +10,10 @@
 
 </div>
 
+## 1.9.1
+
+- Fix missing version on the NuGet package
+
 ## 1.9.0
 
 - Plugin ported to .NET 9
