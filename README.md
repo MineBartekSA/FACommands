@@ -8,7 +8,7 @@ Originally created by Hiarni & Zaicon
 ![.NET](https://img.shields.io/badge/.NET_9-C%23-512bd4?logo=dotnet&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-f5a623)
 
-[**Download**](../../releases/latest) · [**All versions**](../../releases) · [**Changelog**](CHANGELOG.md)
+[**Download**](../../releases/latest) · [**All versions**](../../releases) · [**Changelog**](CHANGELOG.md) · [**NuGet**](https://www.nuget.org/packages/FACommands)
 
 ## Commands & Permissions
 
